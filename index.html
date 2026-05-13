@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="login-box">
+    <h2 id="welcome"></h2>
+<p>You have successfully logged in</p>
+    <p>Sign in to your account</p>
+
+    <!-- Email -->
+    <input type="email" id="email" placeholder="Enter your email">
+
+    <!-- Password -->
+    <div class="password-box">
+      <input type="password" id="password" placeholder="Enter your password">
+      <span onclick="togglePassword()">👁</span>
+    </div>
+
+    <!-- Forgot -->
+    <p class="forgot">
+      <a href="#">Forgot Password?</a>
+    </p>
+
+    <!-- Login Button -->
+    <button onclick="login()" id="loginBtn">Login</button>
+
+    <!-- Error Message -->
+    <p id="error"></p>
+
+    <!-- Divider -->
+    <div class="divider">OR</div>
+
+    <!-- Social Login -->
+    <div class="social">
+      <button class="google">
+        <img src="https://cdn-icons-png.flaticon.com/512/281/281764.png">
+        Login with Google
+      </button>
+
+      <button class="github">
+        <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png">
+        Login with GitHub
+      </button>
+    </div>
+
+    <!-- Signup -->
+    <p class="signup">
+      Don’t have an account? <a href="signup.html">Sign up</a>
+    </p>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
